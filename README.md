@@ -40,7 +40,7 @@ irreversible (anti-rollback).
 
 ## Download & install
 
-Release: https://github.com/Roboct424/cleanroot2/releases/tag/v0.9.0-cleanroot2-alpha
+Release: https://github.com/Roboct424/cleanroot/releases/tag/v0.9.0-cleanroot2-alpha
 
 - APK: `Cleanroot2-v0.9.0-cleanroot2-alpha.apk` — 12 198 765 bytes,
   SHA-256 `8b389884491e12e811cdea160b49702f57b75b64579b3ed9d9bc09172f57b82c`

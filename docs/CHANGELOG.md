@@ -1,4 +1,4 @@
-# Changelog — Tiramisu 488
+﻿# Changelog — Tiramisu 488
 
 Публичная история версий. Внутренние расследования и device-specific детали
 сюда не переносятся; технические подробности — в `docs/ARCHITECTURE.md`,
@@ -6,7 +6,7 @@
 
 ## 0.9.0-cleanroot2-alpha — 2026-12-31 (Cleanroot 2: licensing cleanup)
 
-- **Новый чистый repo** `Roboct424/cleanroot2`, один initial commit, без
+- **Новый чистый repo** `Roboct424/cleanroot`, один initial commit, без
   старой истории/тегов/релизов. Старый `cleanroot` архивируется/приватный.
 - **Удалено:** `tiramisu-rs/` (10 upstream-файлов), 9 upstream tools,
   `rainbow.sh` + фича Rainbow LED, `proguard-rules.pro`, `Q2Root.kt`;

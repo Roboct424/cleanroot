@@ -1,6 +1,6 @@
-# Cleanroot 2 v0.9.0-cleanroot2-alpha — licensing-clean repository
+﻿# Cleanroot 2 v0.9.0-cleanroot2-alpha — licensing-clean repository
 
-- **New repository:** `Roboct424/cleanroot2` (clean tree, fresh history; old
+- **New repository:** `Roboct424/cleanroot` (clean tree, fresh history; old
   `Roboct424/cleanroot` archived/private and not used for downloads).
 - APK: `Cleanroot2-v0.9.0-cleanroot2-alpha.apk` — **12 198 765 bytes**,
   code **24**, versionName `0.9.0-cleanroot2-alpha`.

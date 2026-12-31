@@ -1,16 +1,16 @@
-﻿# Testers wanted — 15 alpha builds (Cleanroot v0.8.5-cleanroot)
+﻿# Testers wanted — 15 alpha builds (Cleanroot 2 v0.9.0-cleanroot2-alpha)
 
 We need **real-device validation** for the 15 **symbol-verified** alpha builds
 below. The stable 488 build (`52433670048800520` / `5.10.246-gd018cc32fc4f`) is
 already verified — this call is only for the other builds.
 
-**Download:** [v0.8.5-cleanroot](https://github.com/Roboct424/cleanroot/releases/tag/v0.8.5-cleanroot)
-(APK `Cleanroot-v0.8.5-cleanroot.apk`, 12 156 916 B, SHA-256
-`c338a9e5eb8d08bb9d12b484b8df31bf97001cc037387fc48f9c6abfb9028e35`).
+**Download:** [v0.9.0-cleanroot2-alpha](https://github.com/Roboct424/cleanroot/releases/tag/v0.9.0-cleanroot2-alpha)
+(APK `Cleanroot2-v0.9.0-cleanroot2-alpha.apk`, 12 198 765 B, SHA-256
+`8b389884491e12e811cdea160b49702f57b75b64579b3ed9d9bc09172f57b82c`).
 **Report:** [Tester report form](https://github.com/Roboct424/cleanroot/issues/new?template=tester-report.yml) —
 or reply here with the same fields.
 
-**Cleanroot 0.8.0 is a new package** (`dev.roboct.cleanroot`): it installs
+**Cleanroot 2 keeps the package** (`dev.roboct.cleanroot`): it installs
 alongside old Tiramisu (`tir.am.isu`), with a new UID and **new ADB key**;
 settings do not migrate. Authorize the new key before the first root:
 `/data/data/dev.roboct.cleanroot/files/adbhome/.android/adbkey.pub` →
@@ -32,8 +32,7 @@ survives a failed root attempt. Enable once with `tools/preroot-shield.sh`
   cleared by a reboot.
 - **Back up first; keep a spare headset** if a bad boot would be a problem.
   Do **not** update your only 488 headset to 526/531 — 488 → 526 is irreversible
-  (anti-rollback). The 488 stable release is separate:
-  [v0.4.6-clean](https://github.com/Roboct424/cleanroot/releases/tag/v0.4.6-clean).
+  (anti-rollback). The 488 build is verified in Cleanroot 2 itself.
 - **Never post serial numbers, account IDs, activation/pairing data or
   unredacted screenshots.** Replace ADB serials with `<serial>`.
 - Patched builds `53145330034700520` (Quest 3) and `4183210022500610` (Quest 3S)
@@ -81,7 +80,7 @@ Then find your exact build + kernel:
 
 ## What to do
 
-1. Install the alpha APK: `adb install -r Cleanroot-v0.8.5-cleanroot.apk`
+1. Install the alpha APK: `adb install -r Cleanroot2-v0.9.0-cleanroot2-alpha.apk`
    (verify SHA-256 first).
 2. Open **Tiramisu**, keep USB debugging authorised, tap **Root** (normal gate;
    no experimental bypass).

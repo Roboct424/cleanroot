@@ -1,4 +1,4 @@
-# Third-party notices / THIRD-PARTY-NOTICES
+﻿# Third-party notices / THIRD-PARTY-NOTICES
 
 **Cleanroot 2** — clean-room root for Meta Quest 3 / 3S.
 Repository license: **GPL-3.0** (`LICENSE`).  Own cleanroom code

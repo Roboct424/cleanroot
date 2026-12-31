@@ -1,4 +1,4 @@
-# Cleanroot 2 — clean-room root для Meta Quest 3 / 3S
+﻿# Cleanroot 2 — clean-room root для Meta Quest 3 / 3S
 
 Новый лицензионно-чистый репозиторий проекта. Старый
 `Roboct424/cleanroot` архивирован/приватный; его история, теги и релизы здесь
@@ -33,7 +33,7 @@ per-boot; сделайте backup/keep spare headset. Обновление 488 �
 ## Установка
 
 Release:
-https://github.com/Roboct424/cleanroot2/releases/tag/v0.9.0-cleanroot2-alpha
+https://github.com/Roboct424/cleanroot/releases/tag/v0.9.0-cleanroot2-alpha
 
 - APK: `Cleanroot2-v0.9.0-cleanroot2-alpha.apk` — 12 198 765 байт,
   SHA-256 `8b389884491e12e811cdea160b49702f57b75b64579b3ed9d9bc09172f57b82c`.

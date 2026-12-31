@@ -1,4 +1,4 @@
-# Provenance / PROVENANCE
+﻿# Provenance / PROVENANCE
 
 Cleanroot 2 is a from-scratch licensing cleanup of the Cleanroot project.
 This file records where each component in this repository came from.
