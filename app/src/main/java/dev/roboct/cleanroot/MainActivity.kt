@@ -317,34 +317,6 @@ Dest.TERMINAL -> TerminalScreen(
         }
     }
 
-    private fun openSukiSu(context: android.content.Context) {
-        // The root manager on this headset is Magisk (com.singularity.magisk);
-        // other builds may ship SukiSU Nova / KernelSU. Open whichever exists.
-        val candidates = listOf(
-            "com.sukisu.nova",
-            "com.singularity.magisk",
-            "com.topjohnwu.magisk",
-            "me.weishu.kernelsu",
-            "com.sukisu.ultra",
-        )
-        for (pkg in candidates) {
-            val intent = runCatching {
-                context.packageManager.getLaunchIntentForPackage(pkg)
-            }.getOrNull() ?: continue
-            val started = runCatching {
-                context.startActivity(intent.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK))
-            }.isSuccess
-            if (started) return
-        }
-        // Last resort: ask root to launch the first installed manager package.
-        Thread {
-            for (pkg in candidates) {
-                val ok = runCatching { dev.roboct.cleanroot.am.Tweaks.runAsRoot("monkey -p $pkg -c android.intent.category.LAUNCHER 1") }
-                    .getOrDefault(false)
-                if (ok) return@Thread
-            }
-        }.start()
-    }
 
     companion object {
         private const val SHIELD_REQ = 4310

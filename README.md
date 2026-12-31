@@ -42,8 +42,8 @@ irreversible (anti-rollback).
 
 Release: https://github.com/Roboct424/cleanroot/releases/tag/v0.9.0-cleanroot2-alpha
 
-- APK: `Cleanroot2-v0.9.0-cleanroot2-alpha.apk` — 12 198 765 bytes,
-  SHA-256 `8b389884491e12e811cdea160b49702f57b75b64579b3ed9d9bc09172f57b82c`
+- APK: `Cleanroot2-v0.9.0-cleanroot2-alpha.apk` — 12 189 785 bytes,
+  SHA-256 `b09125d026804afc283212a0b41151bd9ef981649713ae2c233b9ee7c4d8fc8a`
   (hash is refreshed on the release page after the final build).
 - Package: `dev.roboct.cleanroot` (unchanged; settings/ADB key preserved
   when updating from Cleanroot v0.8.x).  The old `tir.am.isu` app is

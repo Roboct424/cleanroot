@@ -139,11 +139,6 @@ fun RootScreen(
                     .fillMaxWidth()
                     .weight(1f),
             )
-            FridaTile(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .weight(1f),
-            )
         }
         LogTile(
             runner = runner,
@@ -362,62 +357,6 @@ private fun HeroTile(
 }
 
 
-
-@Composable
-private fun FridaTile(modifier: Modifier = Modifier) {
-    var on by remember { mutableStateOf(false) }
-    val scope = rememberCoroutineScope()
-    val startCmd = "pgrep -f tmsvc >/dev/null 2>&1 || " +
-        "(nohup /data/local/tmp/.tiramisu/tmsvc -l 127.0.0.1:29817 </dev/null >/dev/null 2>&1 &); true"
-    val stopCmd = "pkill -f tmsvc 2>/dev/null; true"
-
-    LaunchedEffect(Unit) {
-        val live = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
-            Tweaks.runAsRootOutput("pgrep -f tmsvc >/dev/null 2>&1 && echo on || echo off")
-        }.trim() == "on"
-        on = live
-    }
-
-    BentoTile(modifier = modifier) {
-        Column(
-            verticalArrangement = Arrangement.spacedBy(4.dp),
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(horizontal = 12.dp, vertical = 10.dp),
-        ) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(
-                    text = "Launch Frida",
-                    style = MaterialTheme.typography.titleSmall,
-                    fontWeight = FontWeight.SemiBold,
-                    modifier = Modifier.weight(1f),
-                )
-                Switch(
-                    checked = on,
-                    colors = tiraSwitchColors(),
-                    onCheckedChange = { enable ->
-                        on = enable
-                        scope.launch {
-                            kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
-                                Tweaks.runAsRoot(if (enable) startCmd else stopCmd)
-                            }
-                            kotlinx.coroutines.delay(1200)
-                            val live = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
-                                Tweaks.runAsRootOutput("pgrep -f tmsvc >/dev/null 2>&1 && echo on || echo off")
-                            }.trim() == "on"
-                            on = live
-                        }
-                    },
-                )
-            }
-            Text(
-                text = "starts the injection helper as root on a nonstandard local port",
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
-    }
-}
 
 @Composable
 private fun BootTile(

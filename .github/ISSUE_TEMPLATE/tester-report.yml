@@ -1,4 +1,4 @@
-name: Tester report
+﻿name: Tester report
 description: Report a root attempt on an alpha build (no serial numbers, no private data)
 title: "[Tester] <device> / <build> / <result>"
 labels: ["tester-report", "alpha"]
@@ -42,7 +42,7 @@ body:
     id: apk
     attributes:
       label: Tiramisu APK version (and SHA-256 if you checked it)
-      placeholder: "0.9.0-cleanroot2-alpha / 8b389884…b82c"
+      placeholder: "0.9.0-cleanroot2-alpha / b09125d0…fc8a"
     validations:
       required: true
   - type: dropdown

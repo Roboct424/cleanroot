@@ -1,10 +1,10 @@
-﻿# Cleanroot 2 v0.9.0-cleanroot2-alpha — licensing-clean repository
+# Cleanroot 2 v0.9.0-cleanroot2-alpha — licensing-clean repository
 
 - **New repository:** `Roboct424/cleanroot` (clean tree, fresh history; old
   `Roboct424/cleanroot` archived/private and not used for downloads).
-- APK: `Cleanroot2-v0.9.0-cleanroot2-alpha.apk` — **12 198 765 bytes**,
+- APK: `Cleanroot2-v0.9.0-cleanroot2-alpha.apk` — **12 189 785 bytes**,
   code **24**, versionName `0.9.0-cleanroot2-alpha`.
-- SHA-256: `8b389884491e12e811cdea160b49702f57b75b64579b3ed9d9bc09172f57b82c`
+- SHA-256: `b09125d026804afc283212a0b41151bd9ef981649713ae2c233b9ee7c4d8fc8a`
 - Package `dev.roboct.cleanroot` (unchanged; key/settings preserved when
   updating from Cleanroot v0.8.x).  Old `tir.am.isu` app is separate and
   unsupported by Cleanroot 2.
@@ -27,6 +27,10 @@ tags, releases or PR refs**, built from the cleaned tree:
   q2, SukiSU, frida); `BootRootService` has an explicit unsupported path
   instead of the old engine loop.  Quest 2/Pro and `tir.am.isu` are not
   supported.
+- Also removed the last dead Frida/SukiSU UI hooks: `FridaTile` (tmsvc),
+  unused `openSukiSu`, and the `ScriptEngine` injector implementation
+  (now an explicit no-op: the script library stays, injection is
+  unavailable — no `libfrida-inject.so`/`tmsvc`/`.tiramisu` staging).
 - **libadb.so** (Apache-2.0, AOSP `packages/modules/adb`, modified/
   repackaged): full text `LICENSES/Apache-2.0.txt`, attribution/modification
   `LICENSES/Apache-2.0-NOTICE.txt`, root `NOTICE`, THIRD-PARTY/PROVENANCE.

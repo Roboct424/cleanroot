@@ -20,8 +20,8 @@
 - **Логотип C2** (Constantia, карамель+teal): все mipmap + splash.
 - Root apps (allowlist, Revoke all, фильтры, две колонки) и clean-room UAR
   сохранены; `versionCode=24`, `versionName=0.9.0-cleanroot2-alpha`.
-- APK `Cleanroot2-v0.9.0-cleanroot2-alpha.apk` — 12 198 765 Б, SHA-256
-  `8b389884491e12e811cdea160b49702f57b75b64579b3ed9d9bc09172f57b82c`;
+- APK `Cleanroot2-v0.9.0-cleanroot2-alpha.apk` — 12 189 785 Б, SHA-256
+  `b09125d026804afc283212a0b41151bd9ef981649713ae2c233b9ee7c4d8fc8a`;
   rootd `3634343c…8ec0`, capfix `9801d4ea…`, timer `a96527de…`.
 - Проверено: `assembleRelease` без engine/tiramisu-rs; `testReleaseUnitTest`
   OK; APK 89 entries/16 assets без запрещённых; 488 root/caps full;

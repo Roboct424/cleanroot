@@ -5,8 +5,8 @@ below. The stable 488 build (`52433670048800520` / `5.10.246-gd018cc32fc4f`) is
 already verified — this call is only for the other builds.
 
 **Download:** [v0.9.0-cleanroot2-alpha](https://github.com/Roboct424/cleanroot/releases/tag/v0.9.0-cleanroot2-alpha)
-(APK `Cleanroot2-v0.9.0-cleanroot2-alpha.apk`, 12 198 765 B, SHA-256
-`8b389884491e12e811cdea160b49702f57b75b64579b3ed9d9bc09172f57b82c`).
+(APK `Cleanroot2-v0.9.0-cleanroot2-alpha.apk`, 12 189 785 B, SHA-256
+`b09125d026804afc283212a0b41151bd9ef981649713ae2c233b9ee7c4d8fc8a`).
 **Report:** [Tester report form](https://github.com/Roboct424/cleanroot/issues/new?template=tester-report.yml) —
 or reply here with the same fields.
 

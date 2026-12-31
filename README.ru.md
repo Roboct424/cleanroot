@@ -35,8 +35,8 @@ per-boot; сделайте backup/keep spare headset. Обновление 488 �
 Release:
 https://github.com/Roboct424/cleanroot/releases/tag/v0.9.0-cleanroot2-alpha
 
-- APK: `Cleanroot2-v0.9.0-cleanroot2-alpha.apk` — 12 198 765 байт,
-  SHA-256 `8b389884491e12e811cdea160b49702f57b75b64579b3ed9d9bc09172f57b82c`.
+- APK: `Cleanroot2-v0.9.0-cleanroot2-alpha.apk` — 12 189 785 байт,
+  SHA-256 `b09125d026804afc283212a0b41151bd9ef981649713ae2c233b9ee7c4d8fc8a`.
 - Package `dev.roboct.cleanroot` (прежний; настройки/ADB-ключ сохраняются при
   обновлении с v0.8.x, ключ подписи тот же).
 - `adb install -r Cleanroot2-v0.9.0-cleanroot2-alpha.apk`, открыть Cleanroot,
