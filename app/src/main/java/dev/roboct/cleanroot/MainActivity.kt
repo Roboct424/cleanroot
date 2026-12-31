@@ -406,7 +406,7 @@ onClick = onOpenTerminal,
         Spacer(Modifier.weight(1f))
 
         Text(
-            text = "Cleanroot 2 · 0.9.0",
+            text = "Cleanroot 2 · 0.9.1",
             style = MaterialTheme.typography.labelSmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.padding(start = 10.dp, top = 6.dp, bottom = 3.dp),

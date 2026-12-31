@@ -30,25 +30,25 @@ Upstream: https://github.com/threethan/LightningLauncher — © threethan.
 and Magisk contributors; https://github.com/topjohnwu/Magisk (GPL-3.0).
 Source is available from upstream; binary is bundled unmodified in function.
 
-### libadb.so (Apache-2.0, modified distribution)
+### libadb.so (Apache-2.0, official android-sdk-tools adb)
 
-`app/src/main/jniLibs/arm64-v8a/libadb.so` — 5 142 600 bytes,
-SHA-256 `eb7f20c1e4c1007ba1ab542df28ece9b2ca3839b36510ffd66d8a045f3abf45d`,
-build-id `9ace1dfd7f63db3e8bd9ccacd15259a84023e34c`.
-Upstream: **Android Open Source Project**, `platform/packages/modules/adb`,
-tag **`platform-tools-34.0.0`**, commit **`33e2d1afccc27777f69c33fca25f8fe2bfc77398`**
-(https://android.googlesource.com/platform/packages/modules/adb/);
-Termux build reference `rendiix/termux-adb-fastboot`,
-tag `platform-tools-34.0.0`, commit `0d1311051cca0c6b2ae2282c24df379bd30cb9fe`
-(built in `termux-android-tools/src-android-24`, NDK r25c; version output
-`Version 34.0.0-vanzdobz@gmail.com`); © 2007-2024 The Android Open Source
-Project.  **Modified/repackaged:** adb banner changed to
-`tiramisu  adb bridge version`; renamed to `libadb.so`, embedded in the APK
-and launched as a subprocess by `AdbBin.kt`.  It is **not** bit-identical
-to the public termux-adb-fastboot 34.0.0 asset (5 025 472 B,
-SHA-256 `ba0e334d…a0972`).  Full license text: `LICENSES/Apache-2.0.txt`;
-notice/modification statement with commits/hashes:
-`LICENSES/Apache-2.0-NOTICE.txt`; root `NOTICE`.
+`app/src/main/jniLibs/arm64-v8a/libadb.so` — **7 994 344 bytes**,
+SHA-256 **`e568988ab8f00d2ee043cb1d5781bd578ab66b9ecbdb8351efb68f4ecf6493c4`**,
+version output `Version 34.0.3-52433670048800520`.
+Source/build: **lzhiyong/android-sdk-tools** (Apache-2.0), tag **`34.0.3`**,
+commit **`a850415c060bd3a329a83e817bb215bd648aab35`**;
+AOSP adb gitlink `platform/packages/modules/adb` commit
+**`3a50c1dbd74f48700fd24ea8b5adceb6b7c1fa72`**; built with NDK r27c
+(CMake/Ninja, target `adb`, arm64-v8a, static bionic) from that tag;
+protobuf source gitlink `ebefbd576aa2467ca95db4463367901ec97ac306`
+(host protoc 3.9.1).  Official GitHub Actions asset
+`android-sdk-tools-static-aarch64.zip` (19 314 650 B,
+SHA-256 `de81621cf4502ef4f454be3e8ddf8a40117476212c9680e37ef95925de93ecca`);
+our `libadb.so` is the `platform-tools/adb` entry from it, content unchanged,
+renamed/repackaged for embedding and launched by `AdbBin.kt`.
+**Not self-built in this repo** — upstream release/source gitlinks/asset
+SHA are pinned; full notice `LICENSES/Apache-2.0-NOTICE.txt`,
+license `LICENSES/Apache-2.0.txt`.
 
 ### AndroidX / Compose / Kotlin / Coil / Gradle (Apache-2.0)
 
@@ -65,7 +65,9 @@ stdlib/compiler, Gradle wrapper — Apache-2.0 by their respective authors.
   CVE-2026-143466 UAR helper (facts from GPL-2.0 kernel/BTF + public CVE
   write-up; no copied exploit code).
 - `cleanroom/prop.sh`, `start-rootd.sh`, `assets/scripts/buildtype.sh`,
-  `assets/scripts/nometa.sh`, remaining `tools/*`, `app/` UI — project code.
+  `assets/scripts/nometa.sh`, **`assets/scripts/rainbow.sh`** (clean-room
+  Rainbow LED cycler, own implementation, v0.9.1), remaining `tools/*`,
+  `app/` UI — project code.
 
 ## Not in this repository or APK
 
@@ -73,7 +75,7 @@ stdlib/compiler, Gradle wrapper — Apache-2.0 by their respective authors.
   `tiramisu-rs/`, `tools/apk_check.py`, `authorize_test_key.sh`,
   `build-q2.sh`, `fetch-frida-inject.ps1`, `gen_adb_key.py`,
   `seed_settings.xml`, `socktest/`, `tweak_audit*.sh`,
-  `assets/scripts/rainbow.sh`, `proguard-rules.pro`.
+  upstream `rainbow.sh` (replaced by our own clean-room script), `proguard-rules.pro`.
 - No Rootbeer-Lantern scripts/binaries (`auto488.sh`, `session.sh`,
   `guard.sh`, `rb_su`, `rb_daemon`, `asuid`, `busybox`,
   `singularity-Magisk.apk`), no Bingsu payload, no V4bel/UAR code.
@@ -82,9 +84,12 @@ stdlib/compiler, Gradle wrapper — Apache-2.0 by their respective authors.
 ## Hash audit / license hygiene
 
 Compared every file to upstream `ggman9191/tiramisu` @ `dbe7a07`
-(blob SHA-1): **only `libadb.so` matches** (Apache-2.0, attributed above).
+(blob SHA-1): **0 matching blobs**.
 `gradle.properties` was rewritten; `engine/`, `tiramisu-rs/`, unlicensed
-tools, rainbow.sh and proguard-rules.pro were removed.  `tiramisu-rs/` was
+tools and proguard-rules.pro were removed; upstream `rainbow.sh` was
+replaced by our own clean-room script (v0.9.1); `libadb.so` is now the
+official android-sdk-tools 34.0.3 build. **0 matching blobs in the current
+tree.**  `tiramisu-rs/` was
 previously used for the experimental Q2/Pro engine; Cleanroot 2 supports
 only the cleanroom profiles and no longer has any engine/q2/SukiSU runner
 code.  The old repository is archived/private and is not referenced for

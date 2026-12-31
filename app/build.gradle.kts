@@ -42,8 +42,8 @@ android {
         applicationId = "dev.roboct.cleanroot"
         minSdk = 29
         targetSdk = 34
-        versionCode = 24
-        versionName = "0.9.0-cleanroot2-alpha"
+        versionCode = 25
+        versionName = "0.9.1-cleanroot2-alpha"
         ndk {
             abiFilters += "arm64-v8a"
         }

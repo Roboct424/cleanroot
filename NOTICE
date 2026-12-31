@@ -1,9 +1,11 @@
 Cleanroot 2
 Copyright (C) 2026 Cleanroot contributors
 
-This product includes software developed by The Android Open Source Project:
-  libadb.so — adb, Apache License 2.0, modified/repackaged for embedding.
-  See LICENSES/Apache-2.0.txt and LICENSES/Apache-2.0-NOTICE.txt.
+This product includes adb (libadb.so) from lzhiyong/android-sdk-tools 34.0.3,
+based on The Android Open Source Project's platform/packages/modules/adb:
+  Apache License 2.0; official CI static aarch64 binary repackaged/renamed
+  as libadb.so.  See LICENSES/Apache-2.0.txt,
+  LICENSES/Apache-2.0-NOTICE.txt and PROVENANCE.md for pinned commits.
 
 This product includes Magisk resetprop (GPL-3.0), Lightning Launcher
 (GPL-3.0), and MIT-licensed Rootbeer/Pisces-Lantern timer sources.

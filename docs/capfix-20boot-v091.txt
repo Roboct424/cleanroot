@@ -1,0 +1,42 @@
+caps determinism loop — Cleanroot 0.8.3 UAR
+2026-12-31T22:26:58 BOOT 1/20: reboot
+2026-12-31T22:27:29 BOOT 1: PASS kernel=5.10.246-gd018cc32fc4f boot_id=460fe95b-470f-4b0c-8e5d-1641459902ee root_s=29 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:27:29 BOOT 2/20: reboot
+2026-12-31T22:28:01 BOOT 2: PASS kernel=5.10.246-gd018cc32fc4f boot_id=9bff61d7-b7c9-4160-8fc4-653de67df1c7 root_s=29 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:28:01 BOOT 3/20: reboot
+2026-12-31T22:28:33 BOOT 3: PASS kernel=5.10.246-gd018cc32fc4f boot_id=9327d7b9-0b97-4f68-ba9b-09e9ac8e11ae root_s=31 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:28:33 BOOT 4/20: reboot
+2026-12-31T22:29:05 BOOT 4: PASS kernel=5.10.246-gd018cc32fc4f boot_id=f1de72f2-c847-49d8-b2e1-14334b877e48 root_s=29 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:29:05 BOOT 5/20: reboot
+2026-12-31T22:29:53 BOOT 5: PASS kernel=5.10.246-gd018cc32fc4f boot_id=a3d5a78c-f0ef-42da-8af5-b7d9e69ac299 root_s=46 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:29:53 BOOT 6/20: reboot
+2026-12-31T22:30:29 BOOT 6: PASS kernel=5.10.246-gd018cc32fc4f boot_id=d6dfa7a9-dc90-4d87-a5a2-a7a09cd3fb8f root_s=35 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:30:29 BOOT 7/20: reboot
+2026-12-31T22:31:01 BOOT 7: PASS kernel=5.10.246-gd018cc32fc4f boot_id=1ddb394e-6a63-48c8-abc1-8ec7fdb6be0f root_s=29 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:31:01 BOOT 8/20: reboot
+2026-12-31T22:31:29 BOOT 8: PASS kernel=5.10.246-gd018cc32fc4f boot_id=7fa5173b-141e-40d1-946a-ea7dc6d786f5 root_s=26 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:31:29 BOOT 9/20: reboot
+2026-12-31T22:32:03 BOOT 9: PASS kernel=5.10.246-gd018cc32fc4f boot_id=3fae57a9-beee-4b36-a849-411c4e84b758 root_s=32 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:32:03 BOOT 10/20: reboot
+2026-12-31T22:32:35 BOOT 10: PASS kernel=5.10.246-gd018cc32fc4f boot_id=f99cf772-7dff-49a8-ad67-98ee749487c2 root_s=31 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:32:35 BOOT 11/20: reboot
+2026-12-31T22:33:04 BOOT 11: PASS kernel=5.10.246-gd018cc32fc4f boot_id=37bf0b0b-1da0-4e0c-adb8-ef6c3904df0c root_s=27 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:33:04 BOOT 12/20: reboot
+2026-12-31T22:33:33 BOOT 12: PASS kernel=5.10.246-gd018cc32fc4f boot_id=254e69fd-52cc-4322-9375-2a4ca7651443 root_s=27 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:33:33 BOOT 13/20: reboot
+2026-12-31T22:34:04 BOOT 13: PASS kernel=5.10.246-gd018cc32fc4f boot_id=9e65e302-7fc7-4297-a547-ccc86120a349 root_s=30 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:34:04 BOOT 14/20: reboot
+2026-12-31T22:34:36 BOOT 14: PASS kernel=5.10.246-gd018cc32fc4f boot_id=2ce60ea5-e4ba-45a2-98fd-963ee91cc3fc root_s=29 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:34:36 BOOT 15/20: reboot
+2026-12-31T22:35:10 BOOT 15: PASS kernel=5.10.246-gd018cc32fc4f boot_id=5fc73ed5-33ea-4930-bc88-79ab26a4ca6c root_s=32 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:35:10 BOOT 16/20: reboot
+2026-12-31T22:35:42 BOOT 16: PASS kernel=5.10.246-gd018cc32fc4f boot_id=4ceea5db-a538-4f86-8e11-fc55a6ad3e47 root_s=29 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:35:42 BOOT 17/20: reboot
+2026-12-31T22:36:13 BOOT 17: PASS kernel=5.10.246-gd018cc32fc4f boot_id=d3e69baf-e396-45a2-8d58-0b3af4290a53 root_s=29 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:36:13 BOOT 18/20: reboot
+2026-12-31T22:36:47 BOOT 18: PASS kernel=5.10.246-gd018cc32fc4f boot_id=c4f7f576-929a-409e-8b47-549fe6b5a376 root_s=32 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:36:47 BOOT 19/20: reboot
+2026-12-31T22:37:22 BOOT 19: PASS kernel=5.10.246-gd018cc32fc4f boot_id=53ce6ab0-d81c-4057-84c6-e24a17287373 root_s=32 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:37:22 BOOT 20/20: reboot
+2026-12-31T22:37:53 BOOT 20: PASS kernel=5.10.246-gd018cc32fc4f boot_id=edbf35f0-609a-41c1-a973-7444110dd14e root_s=29 shell_full=True rootd_eff=000001ffffffffff rootd_bnd=000001ffffffffff uar_ok=True all_five=True scratch=0 legacy=False
+2026-12-31T22:37:53 DONE passed=20 failures=0

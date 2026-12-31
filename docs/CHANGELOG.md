@@ -4,6 +4,25 @@
 сюда не переносятся; технические подробности — в `docs/ARCHITECTURE.md`,
 `docs/OPERATIONS.md`, `docs/SECURITY-BYPASSES.md`.
 
+## 0.9.1-cleanroot2-alpha — 2026-12-31 (licensed adb + clean-room Rainbow)
+
+- **libadb.so заменён** на официальный Apache-2.0 static aarch64 `adb` из
+  `lzhiyong/android-sdk-tools` tag **34.0.3** (commit `a850415c…`, AOSP adb
+  gitlink `3a50c1db…`, asset zip SHA `de81621c…`): 7 994 344 Б,
+  SHA-256 `e568988a…93c4`, `Version 34.0.3-52433670048800520`.  Это pinned
+  upstream CI-бинарник, **не self-build**; source/recipe/asset SHA
+  закреплены, честно указано в NOTICE/release note.
+- **Rainbow LED возвращён clean-room:** `assets/scripts/rainbow.sh` — свой
+  24-шаговый RGB-цикл, свой stop-маркер, без upstream-текста; тумблер
+  `rainbow_led` восстановлен.  На 488 проверено: значения brightness
+  меняются, stop → `0 0 0`, процессов не остаётся.
+- APK 13 576 040 Б, SHA-256
+  `197845db051775b2bcbd4e7a186d50c4b3a7c3dcd1dc95a6490a239dfc41847e`,
+  code 25, 90 entries/17 assets.  Hash-аудит vs upstream: **0 совпадений**.
+- Проверено: сборка/JUnit/verify OK; установка code25, reboot, root 6 с,
+  пять caps full, `capfix --selftest` 11/11; **20/20 свежих загрузок PASS**
+  (root 26–32 с, все пять caps, `scratch=0`).
+
 ## 0.9.0-cleanroot2-alpha — 2026-12-31 (Cleanroot 2: licensing cleanup)
 
 - **Новый чистый repo** `Roboct424/cleanroot`, один initial commit, без

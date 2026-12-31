@@ -23,8 +23,9 @@ tags, releases or unlicensed blobs are used here.
 - **Pre-root VPN shield** — always-on VPN blackholes the 92 Meta apps; non-Meta
   apps stay online; works without root and survives a failed root attempt.
 - **Tweaks** — proximity, build-type spoof, captive portal, guardian, No Meta,
-  panel scaling/limit, etc.  Rainbow LED was removed with the unlicensed
-  `rainbow.sh`.
+  panel scaling/limit, etc.  **Rainbow LED** is back in v0.9.1 as an own
+  clean-room 24-step RGB script (`assets/scripts/rainbow.sh`); no upstream
+  `rainbow.sh` text is used.
 
 ## Supported builds
 
@@ -40,15 +41,15 @@ irreversible (anti-rollback).
 
 ## Download & install
 
-Release: https://github.com/Roboct424/cleanroot/releases/tag/v0.9.0-cleanroot2-alpha
+Release: https://github.com/Roboct424/cleanroot/releases/tag/v0.9.1-cleanroot2-alpha
 
-- APK: `Cleanroot2-v0.9.0-cleanroot2-alpha.apk` — 12 189 785 bytes,
-  SHA-256 `b09125d026804afc283212a0b41151bd9ef981649713ae2c233b9ee7c4d8fc8a`
+- APK: `Cleanroot2-v0.9.1-cleanroot2-alpha.apk` — 13 576 040 bytes,
+  SHA-256 `197845db051775b2bcbd4e7a186d50c4b3a7c3dcd1dc95a6490a239dfc41847e`
   (hash is refreshed on the release page after the final build).
 - Package: `dev.roboct.cleanroot` (unchanged; settings/ADB key preserved
   when updating from Cleanroot v0.8.x).  The old `tir.am.isu` app is
   separate.  Key: same release key as v0.8.x.
-- `adb install -r Cleanroot2-v0.9.0-cleanroot2-alpha.apk`
+- `adb install -r Cleanroot2-v0.9.1-cleanroot2-alpha.apk`
 - Open Cleanroot, keep USB debugging authorised, tap **Root**.  The app stages
   `cleanroot`, `timer`, `capfix_488`, `resetprop` from assets.  Root is
   per-boot; “Root on boot”/watchdog options are in the app.
@@ -105,16 +106,19 @@ later stage.  The initial Cleanroot launch via ADB/timer is still required.
 
 - Repository: **GPL-3.0** (`LICENSE`).  Own cleanroom C helpers:
   **GPL-3.0-or-later** with SPDX headers.
-- **No unlicensed engine / tiramisu-rs / rainbow.sh / rootbeer payload.**
+- **No unlicensed engine / tiramisu-rs / rootbeer payload.**
   Removed: `engine/`, all of `tiramisu-rs/`, nine upstream tools,
-  `rainbow.sh` (feature removed), `proguard-rules.pro`; the legacy Q2/SukiSU
-  runner was removed from Kotlin.
+  the upstream `rainbow.sh` (replaced in v0.9.1 by our own clean-room LED
+  script), `proguard-rules.pro`; the legacy Q2/SukiSU runner was removed
+  from Kotlin.
 - **Hash audit** against upstream `ggman9191/tiramisu` @ `dbe7a07`:
-  only `libadb.so` matches, and it is Apache-2.0 AOSP adb with attribution.
+  **0 matching blobs** (also checked `gradle.properties`, `rainbow.sh` and the
+  new `libadb.so`).
 - Third-party components present: MIT timers (Rootbeer/Pisces-Lantern),
   Lightning Launcher (GPL-3.0), resetprop (GPL-3.0), `libadb.so`
-  (Apache-2.0, modified/repackaged — `LICENSES/Apache-2.0.txt` +
-  `LICENSES/Apache-2.0-NOTICE.txt`), AndroidX/Compose/Kotlin/Coil/Gradle
+  (Apache-2.0, official `android-sdk-tools` 34.0.3 static adb, pinned tag/commit
+  and asset SHA — `LICENSES/Apache-2.0.txt` + `LICENSES/Apache-2.0-NOTICE.txt`),
+  AndroidX/Compose/Kotlin/Coil/Gradle
   (Apache-2.0).  Details: `THIRD-PARTY-NOTICES.md`, `PROVENANCE.md`, `NOTICE`.
 - **New history:** this repository was created from a clean tree with one
   initial commit; no old tags/releases/PR refs.  The old repository is
@@ -135,11 +139,11 @@ later stage.  The initial Cleanroot launch via ADB/timer is still required.
   (native/qemu-aarch64/on-device); `cleanroom/timer` rebuilds from
   `third_party/timer_clean_488.c`.
 - APK must contain no `libtiramisu*`, `tiramisu-root`, `assets/rootbeer`,
-  `engine/`, `assets/tiramisu.*`, `rainbow.sh`; only cleanroom/timer/capfix,
-  launcher, scripts and dexopt assets.
+  `engine/`, `assets/tiramisu.*`; only cleanroom/timer/capfix, launcher,
+  scripts (including our own `rainbow.sh`) and dexopt assets.
 - Device validation for Cleanroot 2: install, root, all five caps
   `000001ffffffffff`, handoff, **20/20 fresh boots PASS** — see
-  `docs/RELEASE-v0.9.0-cleanroot2-alpha.md`.
+  `docs/RELEASE-v0.9.1-cleanroot2-alpha.md`.
 
 ## Credits
 

@@ -41,6 +41,8 @@ object Quest488 {
             "Keeps the headset awake; OFF restores the real proximity sensor"),
         Toggle("spoof_build", "Spoof Build Type",
             "ro.build.type=userdebug until disabled; restarts the interface"),
+        Toggle("rainbow_led", "Rainbow LED",
+            "Cycles the status LED through a clean-room RGB sweep"),
         Toggle("captive_portal", "Disable Captive Portal",
             "Allows Wi-Fi networks without internet access"),
         Toggle("guardian", "Disable Guardian",
@@ -175,6 +177,10 @@ object Quest488 {
         "spoof_build" -> {
             Tweaks.ensureScripts(context)
             Tweaks.runAsRoot("/data/local/tmp/buildtype.sh ${if (on) "userdebug" else "user"}")
+        }
+        "rainbow_led" -> {
+            Tweaks.ensureScripts(context)
+            Tweaks.runAsRoot(rainbowCommand(on))
         }
         "no_meta" -> {
             Tweaks.ensureScripts(context)
@@ -344,6 +350,20 @@ object Quest488 {
         )
         "cleanup" -> Tweaks.runAsRoot("rm -rf /data/adb/tiramisu/services")
         else -> false
+        }
+    }
+
+    private fun rainbowCommand(on: Boolean): String {
+        val stop = "/dev/.cleanroot_rainbow_stop"
+        val kill = "pkill -f '[r]ainbow.sh' 2>/dev/null"
+        return if (on) {
+            "$kill; rm -f $stop; " +
+                "setsid sh /data/local/tmp/rainbow.sh </dev/null >/dev/null 2>&1 &"
+        } else {
+            "touch $stop; $kill; rm -f $stop; " +
+                "echo 0 > /sys/class/leds/red/brightness; " +
+                "echo 0 > /sys/class/leds/green/brightness; " +
+                "echo 0 > /sys/class/leds/blue/brightness"
         }
     }
 

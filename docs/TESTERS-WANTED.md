@@ -1,12 +1,12 @@
-﻿# Testers wanted — 15 alpha builds (Cleanroot 2 v0.9.0-cleanroot2-alpha)
+﻿# Testers wanted — 15 alpha builds (Cleanroot 2 v0.9.1-cleanroot2-alpha)
 
 We need **real-device validation** for the 15 **symbol-verified** alpha builds
 below. The stable 488 build (`52433670048800520` / `5.10.246-gd018cc32fc4f`) is
 already verified — this call is only for the other builds.
 
-**Download:** [v0.9.0-cleanroot2-alpha](https://github.com/Roboct424/cleanroot/releases/tag/v0.9.0-cleanroot2-alpha)
-(APK `Cleanroot2-v0.9.0-cleanroot2-alpha.apk`, 12 189 785 B, SHA-256
-`b09125d026804afc283212a0b41151bd9ef981649713ae2c233b9ee7c4d8fc8a`).
+**Download:** [v0.9.1-cleanroot2-alpha](https://github.com/Roboct424/cleanroot/releases/tag/v0.9.1-cleanroot2-alpha)
+(APK `Cleanroot2-v0.9.1-cleanroot2-alpha.apk`, 13 576 040 B, SHA-256
+`197845db051775b2bcbd4e7a186d50c4b3a7c3dcd1dc95a6490a239dfc41847e`).
 **Report:** [Tester report form](https://github.com/Roboct424/cleanroot/issues/new?template=tester-report.yml) —
 or reply here with the same fields.
 
@@ -80,7 +80,7 @@ Then find your exact build + kernel:
 
 ## What to do
 
-1. Install the alpha APK: `adb install -r Cleanroot2-v0.9.0-cleanroot2-alpha.apk`
+1. Install the alpha APK: `adb install -r Cleanroot2-v0.9.1-cleanroot2-alpha.apk`
    (verify SHA-256 first).
 2. Open **Tiramisu**, keep USB debugging authorised, tap **Root** (normal gate;
    no experimental bypass).

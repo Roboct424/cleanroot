@@ -15,8 +15,8 @@
   справа), поиск, «User apps only», фильтры **All / No access / With access**,
   Switch, **Revoke all** с подтверждением, shared-UID предупреждение.
 - **Логотип C2** (Constantia, карамель + мягкий teal).
-- Удалены: `engine/`, весь `tiramisu-rs/`, 9 upstream tools, `rainbow.sh`
-  (фича Rainbow LED удалена), `proguard-rules.pro`, Q2/SukiSU/frida ветки
+- Удалены: `engine/`, весь `tiramisu-rs/`, 9 upstream tools, upstream
+  `rainbow.sh` (в v0.9.1 заменён нашей clean-room реализацией), `proguard-rules.pro`, Q2/SukiSU/frida ветки
   (`Q2Root.kt`, legacy Runner).
 
 ## Поддерживаемые сборки
@@ -33,13 +33,13 @@ per-boot; сделайте backup/keep spare headset. Обновление 488 �
 ## Установка
 
 Release:
-https://github.com/Roboct424/cleanroot/releases/tag/v0.9.0-cleanroot2-alpha
+https://github.com/Roboct424/cleanroot/releases/tag/v0.9.1-cleanroot2-alpha
 
-- APK: `Cleanroot2-v0.9.0-cleanroot2-alpha.apk` — 12 189 785 байт,
-  SHA-256 `b09125d026804afc283212a0b41151bd9ef981649713ae2c233b9ee7c4d8fc8a`.
+- APK: `Cleanroot2-v0.9.1-cleanroot2-alpha.apk` — 13 576 040 байт,
+  SHA-256 `197845db051775b2bcbd4e7a186d50c4b3a7c3dcd1dc95a6490a239dfc41847e`.
 - Package `dev.roboct.cleanroot` (прежний; настройки/ADB-ключ сохраняются при
   обновлении с v0.8.x, ключ подписи тот же).
-- `adb install -r Cleanroot2-v0.9.0-cleanroot2-alpha.apk`, открыть Cleanroot,
+- `adb install -r Cleanroot2-v0.9.1-cleanroot2-alpha.apk`, открыть Cleanroot,
   нажать **Root**. Root per-boot.
 
 ## Root apps
@@ -60,13 +60,14 @@ root-процесс не убивается. Начальный запуск Cle
 
 Репозиторий — GPL-3.0 (`LICENSE`); свои C-компоненты — GPL-3.0-or-later.
 В APK/репо: timers (MIT, Rootbeer/Pisces-Lantern), Lightning Launcher
-(GPL-3.0), resetprop (GPL-3.0), `libadb.so` (Apache-2.0, AOSP adb,
-modified/repackaged — `LICENSES/Apache-2.0.txt` +
-`LICENSES/Apache-2.0-NOTICE.txt`), AndroidX/Compose/Kotlin/Coil/Gradle
-(Apache-2.0). Подробно: `THIRD-PARTY-NOTICES.md`, `PROVENANCE.md`, `NOTICE`.
-Hash-аудит против `ggman9191/tiramisu` @ `dbe7a07`: совпадает только
-`libadb.so` (Apache-2.0). Unlicensed engine/tiramisu-rs/rainbow/rootbeer
-в дереве и APK отсутствуют.
+(GPL-3.0), resetprop (GPL-3.0), `libadb.so` (Apache-2.0 — официальный static
+adb из `android-sdk-tools` 34.0.3, pin tag/commit/asset SHA —
+`LICENSES/Apache-2.0.txt` + `LICENSES/Apache-2.0-NOTICE.txt`),
+AndroidX/Compose/Kotlin/Coil/Gradle (Apache-2.0); `rainbow.sh` v0.9.1 —
+наш clean-room скрипт. Подробно: `THIRD-PARTY-NOTICES.md`, `PROVENANCE.md`,
+`NOTICE`. Hash-аудит против `ggman9191/tiramisu` @ `dbe7a07`: **0
+совпадений**. Unlicensed engine/tiramisu-rs/rootbeer в дереве и APK
+отсутствуют.
 
 ## Проверка
 

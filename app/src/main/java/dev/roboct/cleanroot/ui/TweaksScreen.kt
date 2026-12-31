@@ -194,7 +194,7 @@ fun TweaksScreen(
 
                     ServiceCard("System", "Quest 488-native") {
                         for (id in listOf(
-                            "proximity", "spoof_build",
+                            "proximity", "spoof_build", "rainbow_led",
                             "captive_portal", "guardian", "no_meta",
                         )) {
                             val t = Quest488.toggles.first { it.id == id }

@@ -206,7 +206,7 @@ private fun SettingsRowTile(
                 }
                 SettingsRowSpec.Kind.VERSION -> {
                     Text(row.title, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold)
-            Text("0.9.0-cleanroot2-alpha", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text("0.9.1-cleanroot2-alpha", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 SettingsRowSpec.Kind.ROOT_TYPE -> {
                     Text(row.title, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold)

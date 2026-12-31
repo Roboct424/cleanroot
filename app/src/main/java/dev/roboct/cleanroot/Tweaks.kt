@@ -23,7 +23,7 @@ object Tweaks {
     @Volatile
     var appContext: Context? = null
 
-    private val HELPER_SCRIPTS = listOf("buildtype.sh", "nometa.sh")
+    private val HELPER_SCRIPTS = listOf("rainbow.sh", "buildtype.sh", "nometa.sh")
 
     fun prefs(context: Context): android.content.SharedPreferences =
         context.getSharedPreferences("cleanroot_tweaks", Context.MODE_PRIVATE)

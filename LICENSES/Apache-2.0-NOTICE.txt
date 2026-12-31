@@ -1,41 +1,42 @@
 libadb.so — Apache License 2.0
 ================================
 
-Component: app/src/main/jniLibs/arm64-v8a/libadb.so (5 142 600 bytes)
-  SHA-256: eb7f20c1e4c1007ba1ab542df28ece9b2ca3839b36510ffd66d8a045f3abf45d
-  GNU build-id: 9ace1dfd7f63db3e8bd9ccacd15259a84023e34c
-  Version output: "tiramisu  adb bridge version 1.0.41" /
-                  "Version 34.0.0-vanzdobz@gmail.com"
+Component: app/src/main/jniLibs/arm64-v8a/libadb.so
+  Size: 7 994 344 bytes
+  SHA-256: e568988ab8f00d2ee043cb1d5781bd578ab66b9ecbdb8351efb68f4ecf6493c4
+  Version output: "Android Debug Bridge version 1.0.41"
+                  "Version 34.0.3-52433670048800520"
 
-Upstream source:
-  Android Open Source Project, platform/packages/modules/adb
-  tag platform-tools-34.0.0
-  AOSP tag commit: 33e2d1afccc27777f69c33fca25f8fe2bfc77398
-  (annotated tag object f59384e5e15a2abecf90ab2c9bd165886f1f229c)
-  https://android.googlesource.com/platform/packages/modules/adb/+/33e2d1afccc27777f69c33fca25f8fe2bfc77398
-  Termux source port used for the build tree:
-  https://github.com/rendiix/termux-adb-fastboot
-  tag platform-tools-34.0.0, commit 0d1311051cca0c6b2ae2282c24df379bd30cb9fe
-  Build paths embedded in the binary:
-  /data/data/com.termux/files/home/termux-android-tools/src-android-24/
-    packages/modules/adb/... ; external/boringssl ; protobuf-21.5
-  Android NDK r25c (9519653), per .note.android.ident.
+Upstream source and build:
+  Project: lzhiyong/android-sdk-tools — Apache License 2.0
+  https://github.com/lzhiyong/android-sdk-tools
+  Tag: 34.0.3 -> commit a850415c060bd3a329a83e817bb215bd648aab35
+  AOSP adb source (gitlink in that tag):
+    platform/packages/modules/adb
+    commit 3a50c1dbd74f48700fd24ea8b5adceb6b7c1fa72
+    https://android.googlesource.com/platform/packages/modules/adb/+/3a50c1dbd74f48700fd24ea8b5adceb6b7c1fa72
+  Other pinned source gitlinks in the same tag include:
+    platform/external/protobuf  ebefbd576aa2467ca95db4463367901ec97ac306
+    platform/external/boringssl 2c04491957809476d66abe3edc85ff8ed7e4d5fc
+    platform/system/libbase     2d6a1a3935f411dc81971a04098d4c14539ba115
+  Build: android-sdk-tools build.py with Android NDK (CMake + Ninja),
+    target adb, ABI arm64-v8a, static bionic executable; host protoc
+    libprotoc 3.9.1 built from the pinned protobuf tree.  The released
+    build is the official GitHub Actions artifact in
+    android-sdk-tools-static-aarch64.zip (19 314 650 bytes,
+    SHA-256 de81621cf4502ef4f454be3e8ddf8a40117476212c9680e37ef95925de93ecca).
 
-Copyright: Copyright (C) 2007-2024 The Android Open Source Project
-License:   Apache License, Version 2.0 (full text: LICENSES/Apache-2.0.txt)
-
-Modification / distribution note:
-  This is a modified, separately built/repackaged distribution — it is NOT
-  bit-identical to any public prebuilt asset.  The public
-  termux-adb-fastboot platform-tools-34.0.0 arm64 asset is 5 025 472 bytes,
-  SHA-256 ba0e334d9a134705d8adf5aae775fcb2b307516ab13016db17a5b34d875a0972;
-  our libadb.so is 5 142 600 bytes, SHA-256 eb7f20c1…f45d (different build
-  configuration/source state and modified banner), with the adb version
-  banner changed to "tiramisu  adb bridge version".  It is redistributed
-  as a renamed/re-packaged helper (`libadb.so`) embedded in the Cleanroot
-  APK and launched as a subprocess by AdbBin.kt.  The upstream source is
-  available at the AOSP URL/commit above.  Cleanroot is not endorsed by or
-  affiliated with the Android Open Source Project.
+Distribution note:
+  The official upstream-built `adb` executable from that release is
+  redistributed here unmodified in content, renamed and packaged as the
+  app's native helper `libadb.so` and launched as a subprocess by
+  AdbBin.kt.  It is NOT a self-built binary in this repository; the
+  exact release tag, source gitlinks and asset SHA-256 above pin the
+  upstream build.  The adjacent adb sources are Apache-2.0; the rest of
+  android-sdk-tools is Apache-2.0 (see its LICENSE.txt).
+  Copyright (C) The Android Open Source Project and
+  android-sdk-tools contributors.  Cleanroot is not endorsed by or
+  affiliated with them.
 
 The Apache 2.0 license applies to this component; the rest of Cleanroot is
 GPL-3.0 / GPL-3.0-or-later as described in LICENSE and
