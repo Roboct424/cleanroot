@@ -1,4 +1,4 @@
-﻿# Third-party notices / THIRD-PARTY-NOTICES
+# Third-party notices / THIRD-PARTY-NOTICES
 
 **Cleanroot 2** — clean-room root for Meta Quest 3 / 3S.
 Repository license: **GPL-3.0** (`LICENSE`).  Own cleanroom code
@@ -32,13 +32,22 @@ Source is available from upstream; binary is bundled unmodified in function.
 
 ### libadb.so (Apache-2.0, modified distribution)
 
-`app/src/main/jniLibs/arm64-v8a/libadb.so` — 5 142 600 bytes.
-Upstream: **Android Open Source Project**, `packages/modules/adb`
+`app/src/main/jniLibs/arm64-v8a/libadb.so` — 5 142 600 bytes,
+SHA-256 `eb7f20c1e4c1007ba1ab542df28ece9b2ca3839b36510ffd66d8a045f3abf45d`,
+build-id `9ace1dfd7f63db3e8bd9ccacd15259a84023e34c`.
+Upstream: **Android Open Source Project**, `platform/packages/modules/adb`,
+tag **`platform-tools-34.0.0`**, commit **`33e2d1afccc27777f69c33fca25f8fe2bfc77398`**
 (https://android.googlesource.com/platform/packages/modules/adb/);
-© 2007-2024 The Android Open Source Project.
-Modified/repackaged: renamed to `libadb.so`, embedded in the APK and
-launched as a subprocess by `AdbBin.kt`.  Full license text:
-`LICENSES/Apache-2.0.txt`; notice/modification statement:
+Termux build reference `rendiix/termux-adb-fastboot`,
+tag `platform-tools-34.0.0`, commit `0d1311051cca0c6b2ae2282c24df379bd30cb9fe`
+(built in `termux-android-tools/src-android-24`, NDK r25c; version output
+`Version 34.0.0-vanzdobz@gmail.com`); © 2007-2024 The Android Open Source
+Project.  **Modified/repackaged:** adb banner changed to
+`tiramisu  adb bridge version`; renamed to `libadb.so`, embedded in the APK
+and launched as a subprocess by `AdbBin.kt`.  It is **not** bit-identical
+to the public termux-adb-fastboot 34.0.0 asset (5 025 472 B,
+SHA-256 `ba0e334d…a0972`).  Full license text: `LICENSES/Apache-2.0.txt`;
+notice/modification statement with commits/hashes:
 `LICENSES/Apache-2.0-NOTICE.txt`; root `NOTICE`.
 
 ### AndroidX / Compose / Kotlin / Coil / Gradle (Apache-2.0)

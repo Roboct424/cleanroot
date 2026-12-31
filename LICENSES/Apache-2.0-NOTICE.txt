@@ -2,17 +2,40 @@ libadb.so — Apache License 2.0
 ================================
 
 Component: app/src/main/jniLibs/arm64-v8a/libadb.so (5 142 600 bytes)
-Upstream:  Android Open Source Project, packages/modules/adb
-           https://android.googlesource.com/platform/packages/modules/adb/
+  SHA-256: eb7f20c1e4c1007ba1ab542df28ece9b2ca3839b36510ffd66d8a045f3abf45d
+  GNU build-id: 9ace1dfd7f63db3e8bd9ccacd15259a84023e34c
+  Version output: "tiramisu  adb bridge version 1.0.41" /
+                  "Version 34.0.0-vanzdobz@gmail.com"
+
+Upstream source:
+  Android Open Source Project, platform/packages/modules/adb
+  tag platform-tools-34.0.0
+  AOSP tag commit: 33e2d1afccc27777f69c33fca25f8fe2bfc77398
+  (annotated tag object f59384e5e15a2abecf90ab2c9bd165886f1f229c)
+  https://android.googlesource.com/platform/packages/modules/adb/+/33e2d1afccc27777f69c33fca25f8fe2bfc77398
+  Termux source port used for the build tree:
+  https://github.com/rendiix/termux-adb-fastboot
+  tag platform-tools-34.0.0, commit 0d1311051cca0c6b2ae2282c24df379bd30cb9fe
+  Build paths embedded in the binary:
+  /data/data/com.termux/files/home/termux-android-tools/src-android-24/
+    packages/modules/adb/... ; external/boringssl ; protobuf-21.5
+  Android NDK r25c (9519653), per .note.android.ident.
+
 Copyright: Copyright (C) 2007-2024 The Android Open Source Project
 License:   Apache License, Version 2.0 (full text: LICENSES/Apache-2.0.txt)
 
 Modification / distribution note:
-  The AOSP adb program is redistributed here as a renamed/re-packaged static
-  helper binary (`libadb.so`) embedded in the Cleanroot APK and launched as a
-  subprocess by the app's AdbBin.kt.  It is a modified distribution for
-  embedding; the upstream source is available at the URL above.  Cleanroot is
-  not endorsed by or affiliated with the Android Open Source Project.
+  This is a modified, separately built/repackaged distribution — it is NOT
+  bit-identical to any public prebuilt asset.  The public
+  termux-adb-fastboot platform-tools-34.0.0 arm64 asset is 5 025 472 bytes,
+  SHA-256 ba0e334d9a134705d8adf5aae775fcb2b307516ab13016db17a5b34d875a0972;
+  our libadb.so is 5 142 600 bytes, SHA-256 eb7f20c1…f45d (different build
+  configuration/source state and modified banner), with the adb version
+  banner changed to "tiramisu  adb bridge version".  It is redistributed
+  as a renamed/re-packaged helper (`libadb.so`) embedded in the Cleanroot
+  APK and launched as a subprocess by AdbBin.kt.  The upstream source is
+  available at the AOSP URL/commit above.  Cleanroot is not endorsed by or
+  affiliated with the Android Open Source Project.
 
 The Apache 2.0 license applies to this component; the rest of Cleanroot is
 GPL-3.0 / GPL-3.0-or-later as described in LICENSE and

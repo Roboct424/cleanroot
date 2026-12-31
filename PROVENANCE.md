@@ -1,4 +1,4 @@
-﻿# Provenance / PROVENANCE
+# Provenance / PROVENANCE
 
 Cleanroot 2 is a from-scratch licensing cleanup of the Cleanroot project.
 This file records where each component in this repository came from.
@@ -11,7 +11,7 @@ This file records where each component in this repository came from.
 | `third_party/timer_clean*.c`, `third_party/origin/*` | Rootbeer / Pisces-Lantern group (Jammantech, mlsplays, byteful0xFF, Jamman101213, misavv, ggman9191 and contributors); **MIT** | MIT-derived timer sources; unchanged origin snapshots in `third_party/origin/`, diffs in `third_party/diffs/`; notices preserved in headers |
 | `app/src/main/assets/launcher/LightningLauncher.apk` + `assets/launcher/LICENSE` / `NOTICE.txt` | threethan / Lightning Launcher contributors; **GPL-3.0** | https://github.com/threethan/LightningLauncher; license/notice bundled with the APK |
 | `cleanroom/resetprop` | topjohnwu and Magisk contributors; **GPL-3.0** | Magisk applet (v30.7 lineage); https://github.com/topjohnwu/Magisk; source available from upstream |
-| `app/src/main/jniLibs/arm64-v8a/libadb.so` | The Android Open Source Project; **Apache-2.0**, modified/repackaged | AOSP `packages/modules/adb`; full text `LICENSES/Apache-2.0.txt`; attribution/modification notice `LICENSES/Apache-2.0-NOTICE.txt` |
+| `app/src/main/jniLibs/arm64-v8a/libadb.so` | The Android Open Source Project; **Apache-2.0**, modified/repackaged | AOSP `platform/packages/modules/adb` tag `platform-tools-34.0.0`, commit `33e2d1afccc27777f69c33fca25f8fe2bfc77398`; Termux build `rendiix/termux-adb-fastboot` tag `platform-tools-34.0.0` commit `0d1311051cca0c6b2ae2282c24df379bd30cb9fe`; our binary `eb7f20c1…f45d`, 5 142 600 B, build-id `9ace1dfd…`; banner modified; not bit-identical to upstream asset `ba0e334d…a0972` (5 025 472 B); full notice `LICENSES/Apache-2.0-NOTICE.txt` |
 | AndroidX / Compose / Material3 / Activity / Lifecycle / Core, Kotlin, Coil | respective authors; Apache-2.0 | Maven artifacts pinned in `app/build.gradle.kts` |
 | Gradle wrapper (`gradlew`, `gradle/wrapper/`) | Gradle, Inc.; Apache-2.0 | https://gradle.org |
 | `assets/scripts/buildtype.sh`, `assets/scripts/nometa.sh`, `cleanroom/prop.sh`, `start-rootd.sh`, `tools/*` (remaining) | Cleanroot contributors; GPL-3.0 | Own/modified project scripts; not upstream copies (hash-audited against ggman9191/tiramisu @ dbe7a07) |

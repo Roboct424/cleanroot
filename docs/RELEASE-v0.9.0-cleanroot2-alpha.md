@@ -34,6 +34,13 @@ tags, releases or PR refs**, built from the cleaned tree:
 - **libadb.so** (Apache-2.0, AOSP `packages/modules/adb`, modified/
   repackaged): full text `LICENSES/Apache-2.0.txt`, attribution/modification
   `LICENSES/Apache-2.0-NOTICE.txt`, root `NOTICE`, THIRD-PARTY/PROVENANCE.
+  **Pinned:** AOSP `packages/modules/adb` tag `platform-tools-34.0.0` commit
+  `33e2d1afccc27777f69c33fca25f8fe2bfc77398`; termux-adb-fastboot tag
+  `platform-tools-34.0.0` commit `0d1311051cca0c6b2ae2282c24df379bd30cb9fe`
+  (`termux-android-tools/src-android-24`, NDK r25c, build-id `9ace1dfd…`,
+  adb version 34.0.0, banner `tiramisu  adb bridge version`).  Our binary
+  `eb7f20c1…f45d` (5 142 600 B) is **not** bit-identical to the public
+  termux-adb-fastboot asset `ba0e334d…a0972` (5 025 472 B); see NOTICE.
 - **Documentation:** `PROVENANCE.md` (file → author/license/source),
   rewritten `THIRD-PARTY-NOTICES.md` (only components actually present:
   MIT timers, Lightning GPL-3.0, resetprop GPL-3.0, libadb Apache-2.0,
