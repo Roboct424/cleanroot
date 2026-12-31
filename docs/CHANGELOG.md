@@ -1,4 +1,4 @@
-﻿# Changelog — Tiramisu 488
+# Changelog — Tiramisu 488
 
 Публичная история версий. Внутренние расследования и device-specific детали
 сюда не переносятся; технические подробности — в `docs/ARCHITECTURE.md`,
@@ -25,7 +25,9 @@
   rootd `3634343c…8ec0`, capfix `9801d4ea…`, timer `a96527de…`.
 - Проверено: `assembleRelease` без engine/tiramisu-rs; `testReleaseUnitTest`
   OK; APK 89 entries/16 assets без запрещённых; 488 root/caps full;
-  20-boot loop — см. release note.
+  **20/20 свежих загрузок PASS** на build `8b389884…` (root 26–44 с, все
+  пять полей, `scratch=0`); финальный `b09125d0…` (минус мёртвый
+  Frida/SukiSU) установлен, root/caps и `capfix --selftest` 11/11 — OK.
 
 ## 0.8.5-cleanroot — 2026-12-31 (stable; Root apps UI fixes)
 

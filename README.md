@@ -1,4 +1,4 @@
-﻿# Cleanroot 2 — clean-room root & tweaks for Meta Quest 3 / 3S
+# Cleanroot 2 — clean-room root & tweaks for Meta Quest 3 / 3S
 
 Cleanroot 2 is a **new, license-clean repository** for the Cleanroot project.
 It is a clean-room root for the verified Quest 3 build 488 (and
@@ -138,7 +138,7 @@ later stage.  The initial Cleanroot launch via ADB/timer is still required.
   `engine/`, `assets/tiramisu.*`, `rainbow.sh`; only cleanroom/timer/capfix,
   launcher, scripts and dexopt assets.
 - Device validation for Cleanroot 2: install, root, all five caps
-  `000001ffffffffff`, handoff, 20 fresh boots — see
+  `000001ffffffffff`, handoff, **20/20 fresh boots PASS** — see
   `docs/RELEASE-v0.9.0-cleanroot2-alpha.md`.
 
 ## Credits

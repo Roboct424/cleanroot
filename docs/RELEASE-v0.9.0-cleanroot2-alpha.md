@@ -70,9 +70,13 @@ tags, releases or PR refs**, built from the cleaned tree:
 - Device 488 (stock `5.10.246-gd018cc32fc4f`): APK installed (code 24),
   root via the normal CleanRoot flow, timer/cleanroot up, all five caps
   `000001ffffffffff`; policy file preserved (`com.gate4.installer`).
-- 20-boot loop: results appended to
-  `analysis/cleanroom-root/caps-determinism-results.txt` (filled by the
-  cleanroot2 run); selftest `capfix_488 --selftest` 11/11.
+- **20/20 fresh boots PASS, 0 failures** on v0.9.0 build `8b389884…`:
+  every boot root 26–44 s, all five fields `000001ffffffffff` in shell and
+  rootd, `caps UAR OK`, zero `caps scratch`, no legacy; results in
+  `analysis/cleanroom-root/caps-determinism-results-cleanroot2.txt`.
+  The final APK `b09125d0…` differs only by removal of dead Frida/SukiSU
+  hooks and docs; it was installed on 488 and verified (root, five caps,
+  `capfix_488 --selftest` **11/11 PASS**).
 - The headset display was ON during root testing but UI interactions for
   the new logo/layout were not screenshotted; `docs/logo-c2.png` is the
   exact icon source.
