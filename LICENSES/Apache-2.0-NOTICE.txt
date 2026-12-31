@@ -1,0 +1,19 @@
+libadb.so — Apache License 2.0
+================================
+
+Component: app/src/main/jniLibs/arm64-v8a/libadb.so (5 142 600 bytes)
+Upstream:  Android Open Source Project, packages/modules/adb
+           https://android.googlesource.com/platform/packages/modules/adb/
+Copyright: Copyright (C) 2007-2024 The Android Open Source Project
+License:   Apache License, Version 2.0 (full text: LICENSES/Apache-2.0.txt)
+
+Modification / distribution note:
+  The AOSP adb program is redistributed here as a renamed/re-packaged static
+  helper binary (`libadb.so`) embedded in the Cleanroot APK and launched as a
+  subprocess by the app's AdbBin.kt.  It is a modified distribution for
+  embedding; the upstream source is available at the URL above.  Cleanroot is
+  not endorsed by or affiliated with the Android Open Source Project.
+
+The Apache 2.0 license applies to this component; the rest of Cleanroot is
+GPL-3.0 / GPL-3.0-or-later as described in LICENSE and
+THIRD-PARTY-NOTICES.md.

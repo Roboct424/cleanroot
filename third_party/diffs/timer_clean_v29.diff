@@ -1,0 +1,52 @@
+--- origin/rootbeer-lantern-timer_clean_488.c
++++ third_party/timer_clean_v29.c
+@@ -1,5 +1,10 @@
+ /*
+  * SPDX-License-Identifier: MIT
++ *
++ * Original timer_clean.c: Jammantech / Rootbeer group (Rootbeer / Pisces-Lantern),
++ * MIT-licensed. This file is MIT-derived Rootbeer/Pisces code with documented
++ * v2.9 target changes, NOT a clean-room reimplementation. Origin snapshot,
++ * SHA-256 and diff: THIRD-PARTY-NOTICES.md and third_party/diffs/.
+  *
+  * CVE-2026-98260 - posix cpu timers: unprivileged uid-0 shell
+  * Port targets: Meta Quest 3 (eureka) and Quest 3S (panther), HorizonOS 2.10.0
+@@ -116,10 +121,10 @@
+ #else
+ #define TARGET_NAME  "eureka"
+ #define TARGET_LABEL "Quest 3"
+-#define TARGET_BUILD "52433670048800520"
+-#define TARGET_BUILD_ALT "52433670048800520"
+-#define TARGET_KERNEL "5.10.246-gd018cc32fc4f"
+-#define TARGET_KERNEL_ALT "5.10.246-gd018cc32fc4f"
++#define TARGET_BUILD "52641960031600520"
++#define TARGET_BUILD_ALT "52641960034500520"
++#define TARGET_KERNEL "5.10.252-g74b2e12baa96"
++#define TARGET_KERNEL_ALT "5.10.252-g069503b55c4a"
+ #endif
+ 
+ #define TR "/sys/kernel/tracing"
+@@ -156,12 +161,12 @@
+ #if defined(TARGET_PANTHER)
+ #define LINK_TIMER_SITE    0xffffffc0082bc730ULL
+ #else
+-#define LINK_TIMER_SITE    0xffffffc0082bbeacULL
++#define LINK_TIMER_SITE    0xffffffc0082bad20ULL
+ #endif
+ #if defined(TARGET_PANTHER)
+ #define LINK_SELINUX_STATE 0xffffffc00a9431d8ULL /* struct selinux_state, .bss */
+ #else
+-#define LINK_SELINUX_STATE 0xffffffc00a943198ULL /* struct selinux_state, .bss */
++#define LINK_SELINUX_STATE 0xffffffc00a953198ULL /* struct selinux_state, .bss */
+ #endif
+ 
+ /*
+@@ -174,7 +179,7 @@
+ #if defined(TARGET_PANTHER)
+ #define LINK_PERF_PARANOID 0xffffffc00a6ea208ULL
+ #else
+-#define LINK_PERF_PARANOID 0xffffffc00a6ea408ULL
++#define LINK_PERF_PARANOID 0xffffffc00a6fa208ULL
+ #endif
+ 
+ /* KASLR sanity window for arm64 VA_BITS=39: offset = 2^36 + (seed & mask). */

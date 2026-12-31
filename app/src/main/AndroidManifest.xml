@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+
+    <application
+        android:label="Cleanroot"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@style/Theme.Cleanroot"
+        android:extractNativeLibs="true"
+        android:allowBackup="false">
+
+        <activity
+            android:name="dev.roboct.cleanroot.am.MainActivity"
+            android:exported="true"
+            android:resizeableActivity="true"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize">
+            <layout
+                android:defaultWidth="1024dp"
+                android:defaultHeight="640dp"
+                android:minWidth="800dp"
+                android:minHeight="500dp"
+                android:gravity="center" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Rescue entry: open from the headset browser / bookmark even
+                 if the app did not auto-start.  No ADB / unknown sources. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="cleanroot" android:host="open" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name="dev.roboct.cleanroot.am.BootReceiver"
+            android:exported="true">
+            <intent-filter>
+<action android:name="android.intent.action.BOOT_COMPLETED" />
+<action android:name="android.intent.action.USER_PRESENT" />
+<action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name="dev.roboct.cleanroot.am.root.BootRootService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+    <service
+        android:name="dev.roboct.cleanroot.am.WatchdogService"
+        android:exported="false"
+        android:foregroundServiceType="dataSync" />
+    <service
+        android:name="dev.roboct.cleanroot.am.RescueService"
+        android:exported="false"
+        android:foregroundServiceType="dataSync" />
+    <service
+        android:name="dev.roboct.cleanroot.am.ShieldVpnService"
+        android:exported="true"
+        android:permission="android.permission.BIND_VPN_SERVICE"
+        android:foregroundServiceType="dataSync">
+        <intent-filter>
+            <action android:name="android.net.VpnService" />
+        </intent-filter>
+    </service>
+  </application>
+</manifest>

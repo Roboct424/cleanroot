@@ -1,0 +1,6 @@
+﻿Lightning Launcher (Lightning Launcher+) 10.0.1
+Copyright (c) threethan and contributors
+License: GNU General Public License v3.0 (see LICENSE in this folder)
+Source: https://github.com/threethan/LightningLauncher (tag 10.0.1)
+Release APK: https://github.com/threethan/LightningLauncher/releases/tag/10.0.1
+Bundled unmodified; SHA-256 0435357049f1e1a4f6e72203718a1d42456f8b411537327e6d510a68cf41cb56

@@ -1,0 +1,14 @@
+--- origin/pisces-lantern-timer_clean.c
++++ third_party/timer_clean_public.c
+@@ -1,5 +1,10 @@
+-﻿/*
++/*
+  * SPDX-License-Identifier: MIT
++ *
++ * Original timer_clean.c: Jammantech / Rootbeer group (Rootbeer / Pisces-Lantern),
++ * MIT-licensed. This file is MIT-derived Rootbeer/Pisces code (including the
++ * CVE-2026-52910 reuseport chain), NOT a clean-room reimplementation. Origin
++ * snapshot, SHA-256 and diff: THIRD-PARTY-NOTICES.md and third_party/diffs/.
+  *
+  * CVE-2026-98260 - posix cpu timers: unprivileged uid-0 shell
+  * Port targets: Meta Quest 3 (eureka) and Quest 3S (panther), HorizonOS 2.10.0

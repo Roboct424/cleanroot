@@ -1,0 +1,113 @@
+name: Tester report
+description: Report a root attempt on an alpha build (no serial numbers, no private data)
+title: "[Tester] <device> / <build> / <result>"
+labels: ["tester-report", "alpha"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing! **Never post serial numbers, account IDs, activation
+        data or unredacted screenshots.** Redact ADB serials (e.g. replace with
+        `<serial>`) and any personal information.
+
+        Alpha builds are **symbol-verified only**: a wrong profile may panic or
+        reboot the headset. Root is per-boot. Back up first and keep a spare
+        headset if a bad boot would be a problem. Do not test on your only 488
+        headset by upgrading it — 488 → 526 cannot be rolled back.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Quest 3 (eureka)
+        - Quest 3S (panther)
+        - Other / not sure
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Build — ro.build.version.incremental
+      placeholder: "52641960031600520"
+    validations:
+      required: true
+  - type: input
+    id: kernel
+    attributes:
+      label: Kernel — uname -r
+      placeholder: "5.10.252-g74b2e12baa96"
+    validations:
+      required: true
+  - type: input
+    id: apk
+    attributes:
+      label: Tiramisu APK version (and SHA-256 if you checked it)
+      placeholder: "0.9.0-cleanroot2-alpha / 8b389884…b82c"
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Root works (uid=0)
+        - No root / timed out
+        - Panic / reboot
+        - Gate refused (unsupported build/kernel)
+        - Not tried / other
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: How was the profile selected?
+      options:
+        - Normal gate (auto)
+        - Experimental bypass — auto
+        - Experimental bypass — Dev timer override
+        - Other / not sure
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What did you do?
+      description: Root button / root-on-boot / old dock / tweaks? Battery %, cable, any earlier attempt this boot.
+      placeholder: "Opened Cleanroot, tapped Root; ADB over USB; battery 65%; first attempt this boot."
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log (redacted)
+      description: Paste launch.log tail, relevant logcat lines, or a report issue link. No serials/personal data.
+      render: text
+    validations:
+      required: false
+  - type: input
+    id: battery
+    attributes:
+      label: Battery before/after (%)
+      placeholder: "65% → 63%"
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Redacted screenshot
+      description: Drag a screenshot here after masking serial numbers, account IDs and personal data (or say "no screenshot").
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmations
+      options:
+        - label: I removed serial numbers, account IDs and personal data from everything I posted.
+          required: true
+        - label: I understand alpha is symbol-verified only; a failed attempt may panic/reboot and root lasts only until reboot.
+          required: true
+        - label: I have a backup and accept the risk (and a spare headset if a bad boot is a problem).
+          required: true
+        - label: This is not a patched build (53145330034700520 / 4183210022500610).
+          required: true

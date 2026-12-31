@@ -1,0 +1,16 @@
+Cleanroot 2
+Copyright (C) 2026 Cleanroot contributors
+
+This product includes software developed by The Android Open Source Project:
+  libadb.so — adb, Apache License 2.0, modified/repackaged for embedding.
+  See LICENSES/Apache-2.0.txt and LICENSES/Apache-2.0-NOTICE.txt.
+
+This product includes Magisk resetprop (GPL-3.0), Lightning Launcher
+(GPL-3.0), and MIT-licensed Rootbeer/Pisces-Lantern timer sources.
+Full attribution, sources and license texts: THIRD-PARTY-NOTICES.md,
+LICENSES/, PROVENANCE.md.
+
+Cleanroot's own cleanroom code is GPL-3.0-or-later; the repository as a
+whole is GPL-3.0 (see LICENSE). There is no unlicensed engine, tiramisu-rs,
+rootbeer payload or other third-party exploit code in this repository or
+APK.

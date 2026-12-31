@@ -1,0 +1,84 @@
+# build artifacts
+/target/
+**/target/
+
+# large local-only stuff
+firmware/
+ndk/
+ndk.zip
+w64devkit/
+w64devkit.7z.exe
+lz4/
+lz4.zip
+mingit.zip
+MinGit/
+
+# scratch
+*.log
+notes/
+
+/build/
+app/build/
+.gradle/
+local.properties
+tools/android-sdk/
+tools/gradle/
+tools/jdk/
+tools/zips/
+tools/icon-work/
+app/.cxx/
+ui-shot*.png
+HANDOFF.md
+
+pdg.tar.gz
+tools/gradle-8.7/
+tools/jdk-*/
+
+
+# local-only reference material
+reference/
+working-ref/
+assets/root-stage
+
+# local toolchain + downloads
+tools/ref/
+tools/zips/
+tools/*.zip
+tools/*.tar.gz
+tools/omvll-rel.json
+
+
+.kotlin/
+tools/__pycache__/
+
+build-k.log
+tools/check_*.sh
+tools/*probe*.sh
+tools/*probe*.py
+tools/probe_*.py
+tools/omvll_probe_run.sh
+tools/mkcnxn.py
+tools/cnxn.bin
+tools/*.bin
+tools/pull_shots.sh
+tools/pull_shots.ps1
+tools/wait_device.ps1
+tools/boot_watch.ps1
+tools/ref-relapse/
+tools/auth_lf.sh
+tools/ref*
+
+# device-specific / private runtime data
+app/src/main/assets/entitlement.db
+app/build/
+app/src/main/assets/entitlement-backup*.db
+
+# release signing material — never commit
+*.keystore
+*.jks
+keystore.properties
+release-keys/
+
+# release artifacts / local deliverables
+deliverables/
+*.idsig
